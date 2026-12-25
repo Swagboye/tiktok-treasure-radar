@@ -6,7 +6,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: "*/3 * * * *"
+    - cron: "*/5 * * * *"
 
 jobs:
   telegram-test:
